@@ -1,0 +1,17 @@
+export const airports = [
+  { code: "PAR", city: "Paris" },
+  { code: "CDG", city: "Paris Charles-de-Gaulle" },
+  { code: "ORY", city: "Paris-Orly" },
+  { code: "DXB", city: "Dubaï" },
+  { code: "JFK", city: "New York" },
+  { code: "HND", city: "Tokyo-Haneda" },
+  { code: "NRT", city: "Tokyo-Narita" },
+  { code: "SIN", city: "Singapour" },
+  { code: "MLE", city: "Malé" },
+  { code: "DOH", city: "Doha" },
+  { code: "LHR", city: "Londres-Heathrow" },
+  { code: "LAX", city: "Los Angeles" },
+  { code: "NCE", city: "Nice" },
+  { code: "LYS", city: "Lyon" },
+  { code: "DPS", city: "Bali-Denpasar" },
+];
